@@ -1,14 +1,14 @@
-# VerifiedMark TypeScript Profile (`verifiedmark-ts/0.3`)
+# VerifiedMark TypeScript Profile (`verifiedmark-ts/0.4`)
 
-- **Status:** Release `v0.3` (Canonical Language Profile)
-- **Profile ID:** `verifiedmark-ts/0.3`
-- **Core Baseline:** `verifiedmark-core/0.4` ([Core specification](Core-Specification))
+- **Status:** Working Draft `v0.4` (Canonical Language Profile)
+- **Profile ID:** `verifiedmark-ts/0.4`
+- **Core Baseline:** `verifiedmark-core/0.5` ([Core specification](Core-Specification))
 - **Spec File Suffix:** `*.ts.v.md` / `*.js.v.md`
 - **Manifest File:** `_directory.ts.v.md` (optional, at most one per directory)
 - **Implementation Artifact:** Adjacent `<module>.ts` or `<module>.js` ES module
 - **Extension Rules:** [Profile and extension guide](Extension-Guide)
 
-[Portafilter](https://github.com/bradwestness/portafilter) implements this profile on `verifiedmark-core/0.4` for both TypeScript and checked JavaScript. Its [conformance status](https://github.com/bradwestness/portafilter/blob/main/docs/core-conformance.md) records verification coverage and open work.
+[Portafilter](https://github.com/bradwestness/portafilter) implements this profile on `verifiedmark-core/0.5` for both TypeScript and checked JavaScript. Its [conformance status](https://github.com/bradwestness/portafilter/blob/main/docs/core-conformance.md) records verification coverage and open work.
 
 ## 1. Artifacts and signatures
 
